@@ -69,6 +69,15 @@ accent   —           not chosen yet; do not invent one
 
 Hover stays a light gray (`#f3f4f6`) or lighter.
 
+## Accent color principles
+
+When a product chooses an accent color:
+
+- The saturated version of the accent is used only for primary actions (main buttons, key links, focus).
+- Secondary elements (hover states, light backgrounds, subtle highlights) use a very light version of the same accent, matched to the visual intensity of the current gray canvas/hover (`#F8F9FB` / `#f3f4f6`).
+- The accent does not recolor surfaces, body text, or the canvas. Black ink and the near-white gray canvas stay.
+- The choice of accent is free. Do not default to any specific hue.
+
 ## Change a color without restyling
 
 - Colors are roles. To recolor a product, change the role's value. Do not paint components one by one.
@@ -88,7 +97,7 @@ Hover stays a light gray (`#f3f4f6`) or lighter.
 
 ## Do not
 
-- Blue, indigo, or any accent hue before one is chosen for that product.
+- Any accent hue before one is chosen for that product.
 - Gradients, glass, blobs, or a colored icon tile on every card.
 - A tinted page background. The canvas stays a neutral near-white gray.
 - Gray text on a gray canvas. Put secondary text on a white surface, or make it black.
@@ -102,7 +111,7 @@ Hover stays a light gray (`#f3f4f6`) or lighter.
 - [ ] The page frame is the gray canvas. Sidebar and header are white.
 - [ ] Content sits on white surfaces (cards). Text, the main action, links, and focus are black.
 - [ ] Sidebar groups features by subject. Cards separate groups of elements.
-- [ ] No blue or other accent appears (unless the product has explicitly chosen one).
+- [ ] No accent appears (unless the product has explicitly chosen one).
 - [ ] Every icon is a Material Symbols Outlined ligature.
 - [ ] A future accent could be added by changing one role, without repainting the canvas or the type.
 
